@@ -6,3 +6,5 @@ soma = 2 + 2
 print(soma)
 print("verificar")
 print("vamosl lá")
+teste = "commit"
+print(teste)
